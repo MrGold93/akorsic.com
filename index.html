@@ -6,36 +6,36 @@
 <meta name="color-scheme" content="dark">
 <style>
 *{box-sizing:border-box}
-body{margin:0;background:#0b1312;color:#f4f6ef;font:16px system-ui,sans-serif;min-height:100svh}
+body{margin:0;background:#000000;color:#ffffff;font:16px system-ui,sans-serif;min-height:100svh}
 main{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);min-height:100svh}
 .side{padding:clamp(40px,8vh,88px) clamp(24px,5vw,80px)}
-.cv{background:#101c1a;border-left:1px solid #263b35}
+.cv{background:#000000;border-left:1px solid #262626}
 h2{font:normal 30px/1.2 Georgia,serif;letter-spacing:-.03em;margin:0 0 24px}
 h3{font-size:18px;font-weight:600;line-height:1.35;margin:0}
 .cv .org{color:#b5edcb}
 @media(min-width:861px) and (min-height:680px){.side:first-child{position:sticky;top:0;align-self:start}}
 .cv section+section{margin-top:48px}
 .cv ol{list-style:none;margin:0;padding:0}
-.cv li{display:grid;grid-template-columns:112px minmax(0,1fr);gap:4px 24px;padding:20px 0;border-top:1px solid #263b35}
-.when{color:#9fbdb0;font-size:14px;line-height:1.7}
-.cv p{margin:4px 0 0;color:#c0d8ce;line-height:1.55}
+.cv li{display:grid;grid-template-columns:112px minmax(0,1fr);gap:4px 24px;padding:20px 0;border-top:1px solid #262626}
+.when{color:#a3a3a3;font-size:14px;line-height:1.7}
+.cv p{margin:4px 0 0;color:#cfcfcf;line-height:1.55}
 h1{font:normal clamp(38px,6vw,84px)/1.12 Georgia,serif;letter-spacing:-.06em;margin:0}
 a{color:inherit;text-decoration:none}
-.linkedin b{font:bold 16px Arial;letter-spacing:-1px;background:#d6e9e2;color:#0b1312;border-radius:3px;width:19px;line-height:19px;text-align:center}
+.linkedin b{font:bold 16px Arial;letter-spacing:-1px;background:#ffffff;color:#000000;border-radius:3px;width:19px;line-height:19px;text-align:center}
 
 header{padding:clamp(8px,2vw,18px) 0 clamp(32px,6vh,60px)}
-address{display:flex;align-items:center;gap:12px 28px;flex-wrap:wrap;font:normal 16px system-ui;color:#c0d8ce;margin-top:24px}
+address{display:flex;align-items:center;gap:12px 28px;flex-wrap:wrap;font:normal 16px system-ui;color:#cfcfcf;margin-top:24px}
 address a{display:inline-flex;align-items:center;gap:10px;min-height:44px}
 address a:hover{color:#d5ffc0;text-decoration:underline;text-underline-offset:5px}
-.label{font-size:11px;letter-spacing:.21em;text-transform:uppercase;font-weight:600;color:#bbe0cc;margin-bottom:16px}
-.project{background:radial-gradient(ellipse at 87% 68%,#1c483c,transparent 58%),linear-gradient(115deg,#162623,#112a23)}
-.project{position:relative;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;isolation:isolate;overflow:hidden;padding:clamp(24px,5vw,52px);height:clamp(210px,24vw,300px);border:1px solid #344d45;border-radius:18px}
+.label{font-size:11px;letter-spacing:.21em;text-transform:uppercase;font-weight:600;color:#b8b8b8;margin-bottom:16px}
+.project{background:radial-gradient(ellipse at 87% 68%,#161616,transparent 58%),#0a0a0a}
+.project{position:relative;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;isolation:isolate;overflow:hidden;padding:clamp(24px,5vw,52px);height:clamp(210px,24vw,300px);border:1px solid #2e2e2e;border-radius:18px}
 .art{position:absolute;height:120%;right:-12%;top:50%;transform:translateY(-50%);z-index:-1;mask-image:linear-gradient(90deg,transparent,#000 38%)}
 strong{font-size:clamp(32px,3.6vw,50px);font-weight:500;letter-spacing:-.055em}
 .domain{display:flex;align-items:center;gap:10px;margin-top:12px;color:#b5edcb;font-size:16px}
-.project:hover{border-color:#a6debd;background-color:#1b332d}
+.project:hover{border-color:#a6debd;background-color:#121212}
 a:focus-visible{outline:3px solid #acf5c8;outline-offset:5px}
-@media(max-width:860px){main{grid-template-columns:minmax(0,1fr)}.cv{border-left:0;border-top:1px solid #263b35}h1{font-size:clamp(40px,12vw,84px)}}
+@media(max-width:860px){main{grid-template-columns:minmax(0,1fr)}.cv{border-left:0;border-top:1px solid #262626}h1{font-size:clamp(40px,12vw,84px)}}
 @media(max-width:650px){.art{height:115%;right:-14%}address{font-size:15px;gap:0 20px;margin-top:16px}h1{font-size:clamp(40px,12vw,70px)}}
 @media(max-width:470px){.cv li{grid-template-columns:minmax(0,1fr)}.art{height:106%;right:-25%;mask-image:linear-gradient(90deg,transparent 8%,black 55%)}address{align-items:flex-start;flex-direction:column}}
 @media(prefers-reduced-motion:no-preference){.art,a{transition:transform .45s,border-color .2s}.project:hover .art{transform:translateY(-50%) rotate(9deg)}}
